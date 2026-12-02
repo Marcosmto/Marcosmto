@@ -2,7 +2,7 @@
 
 # Olá! Eu sou o Marcos Monteiro 👋
 
-**Analista / Desenvolvedor em formação** · Automação · Dados · Excel/VBA · Python
+**Analista / Desenvolvedor em formação** · Automação · Dados · Excel/VBA · Python · Power BI
 
 Espírito Santo, Brasil · Aberto a oportunidades em TI
 
@@ -49,14 +49,15 @@ Tenho experiência em automatizar rotinas administrativas e sistemas web (RPA co
 
 | Projeto | Descrição | Stack |
 |---------|-----------|-------|
-| [**sales-dashboard-excel**](https://github.com/Marcosmto/sales-dashboard-excel) | Dashboard interativo de vendas com +3.600 registros, pivots e gráficos | Excel |
-| [**PowerBI-Modelagem-de-Dados-Portfolio**](https://github.com/Marcosmto/PowerBI-Modelagem-de-Dados-Portfolio) | Modelagem Star Schema, relacionamentos e medidas DAX | Power BI |
-| [**PROCESSOS-GED**](https://github.com/Marcosmto/PROCESSOS-GED) | RPA para criação em lote de processos no GED (SEFAZ-ES) | Python, Selenium |
-| [**jogo-da-memoria**](https://github.com/Marcosmto/jogo-da-memoria) | Jogo da memória com tema de tecnologias web | HTML, CSS, JS |
-| [**Churrascometro**](https://github.com/Marcosmto/Churrascometro) | Calculadora de churrasco com regras de negócio | HTML, CSS, JS |
-| [**moveSpeedAPP**](https://github.com/Marcosmto/moveSpeedAPP) | Velocímetro web com Geolocation API | HTML, JS, Bootstrap |
-| [**telaLogin**](https://github.com/Marcosmto/telaLogin) | Tela de login com fundo animado | HTML, CSS |
-| [**Formulario**](https://github.com/Marcosmto/Formulario) | Formulário de cadastro para desenvolvedores | HTML, CSS |
+| [**powerbi-sales-analytics-portfolio**](https://github.com/Marcosmto/powerbi-sales-analytics-portfolio) | Sales analytics dashboard (revenue, margin, brands, regions — 2017–2019) | Power BI, DAX |
+| [**PowerBI-Modelagem-de-Dados-Portfolio**](https://github.com/Marcosmto/PowerBI-Modelagem-de-Dados-Portfolio) | Data modeling with Star Schema, relationships and DAX measures | Power BI |
+| [**sales-dashboard-excel**](https://github.com/Marcosmto/sales-dashboard-excel) | Interactive sales dashboard with 3,600+ records, pivots and charts | Excel |
+| [**PROCESSOS-GED**](https://github.com/Marcosmto/PROCESSOS-GED) | RPA for batch process creation in GED (SEFAZ-ES) | Python, Selenium |
+| [**jogo-da-memoria**](https://github.com/Marcosmto/jogo-da-memoria) | Memory game with web technologies theme | HTML, CSS, JS |
+| [**Churrascometro**](https://github.com/Marcosmto/Churrascometro) | BBQ calculator with business rules | HTML, CSS, JS |
+| [**moveSpeedAPP**](https://github.com/Marcosmto/moveSpeedAPP) | Web speedometer using Geolocation API | HTML, JS, Bootstrap |
+| [**telaLogin**](https://github.com/Marcosmto/telaLogin) | Login screen with animated background | HTML, CSS |
+| [**Formulario**](https://github.com/Marcosmto/Formulario) | Developer registration form | HTML, CSS |
 
 ---
 
