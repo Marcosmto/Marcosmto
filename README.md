@@ -2,7 +2,7 @@
 
 # Olá! Eu sou o Marcos Monteiro 👋
 
-**Analista / Desenvolvedor em formação** · Automação · Dados · Excel/VBA · Python · Power BI
+**Analista** · Automação · Dados · Excel/VBA · Python · Power BI
 
 Espírito Santo, Brasil · Aberto a oportunidades em TI
 
